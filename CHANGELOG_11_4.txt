@@ -1,0 +1,9 @@
+NOVA ULTIMATE 11.4 - Telemetry update
+
+- Focuses on the telemetry sender only; recovery/relaunch logic is unchanged.
+- Sends one fresh sample at a time; does not queue stale samples or overlap requests.
+- Retries with increasing intervals after request failures.
+- Reports when telemetry resumes and gives clearer HTTP/API error information.
+- FPS/ping sender remains separate from Windows-side RAM monitoring.
+
+Note: HTTP 8 can still occur if the executor blocks localhost HTTP requests or uses an incompatible request API. This update cannot override executor restrictions.
