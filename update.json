@@ -1,5 +1,5 @@
 {
-  "version": "11.1.0",
-  "zip_url": "https://github.com/madara914/nova-ultimate-updates/releases/download/v11.1.0/NOVA_ULTIMATE_V11_1_RELEASE_CORRIGIDO.zip",
-  "sha256": "f9efab4d870ec5f2d8b393860b5309f5d883bf436c3a9d7bb9fa2a0616580267"
+  "version": "11.2.0",
+  "zip_url": "https://raw.githubusercontent.com/madara914/nova-ultimate-updates/main/NOVA_ULTIMATE_V11_2_RAM.zip",
+  "sha256": "046b20e0e0b937ae1f12429905ae3828c7141ffd0e2f936443ac2ad62581a1a6"
 }
